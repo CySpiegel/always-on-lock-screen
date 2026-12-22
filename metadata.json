@@ -1,0 +1,8 @@
+{
+  "uuid": "always-on@local",
+  "name": "Always On Lock Screen",
+  "description": "Keep the GNOME lock screen visible without changing desktop idle or system suspend settings.",
+  "shell-version": ["49"],
+  "session-modes": ["user", "unlock-dialog"],
+  "version": 2
+}
