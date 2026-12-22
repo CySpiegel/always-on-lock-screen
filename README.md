@@ -4,24 +4,32 @@ GNOME Shell 49 extension for Wayland. Keeps the normal lock screen visible and s
 
 ## Install for your user
 
-Download `always-on@local.shell-extension.zip` from the [latest release](https://github.com/CySpiegel/always-on-lock-screen/releases/latest), not GitHub's “Source code” archive. If you cloned the repository, run `gnome-extensions pack --force .` first.
+Download `always-on@cyspiegel.github.io.shell-extension.zip` from the [latest release](https://github.com/CySpiegel/always-on-lock-screen/releases/latest), not GitHub's “Source code” archive. If you cloned the repository, run `gnome-extensions pack --force .` first.
 
 From the directory containing the extension ZIP, run:
 
-    gnome-extensions install ./always-on@local.shell-extension.zip
+    gnome-extensions install ./always-on@cyspiegel.github.io.shell-extension.zip
 
-Save your work, log out of GNOME and sign back in. Enable **Always On Lock Screen** in Extensions or run:
+Save your work, log out of GNOME and sign back in.
 
-    gnome-extensions enable always-on@local
-    gnome-extensions info always-on@local
+**Upgrading from v2 or earlier?** GNOME treats v3 as a separate extension because its UUID changed. Disable the old copy before enabling the new one:
 
-Check that the extension is active before relying on it. For the first test, save your work first, press Super+L and wait at least a minute. The lock screen should remain visible. No reboot or changes to system services are required.
+    gnome-extensions disable always-on@local
 
-## Update an existing installation
+Enable the new extension and check its status:
 
-    gnome-extensions install --force ./always-on@local.shell-extension.zip
+    gnome-extensions enable always-on@cyspiegel.github.io
+    gnome-extensions info always-on@cyspiegel.github.io
 
-Log out of GNOME and back in to load the new code. Check `gnome-extensions info always-on@local` for version 2 and `State: ACTIVE`. Toggling the extension in the current session does not reload its JavaScript.
+Look for `State: ACTIVE`. Once the new copy works, you can remove the old one with `gnome-extensions uninstall always-on@local`.
+
+To test it, save your work, press Super+L and wait at least a minute. The lock screen should remain visible. No reboot or changes to system services are required.
+
+## Update an existing v3 or later installation
+
+    gnome-extensions install --force ./always-on@cyspiegel.github.io.shell-extension.zip
+
+Log out of GNOME and back in to load the new code. Check `gnome-extensions info always-on@cyspiegel.github.io` for the expected version and `State: ACTIVE`. Toggling the extension in the current session does not reload its JavaScript.
 
 ## Limits
 
@@ -31,8 +39,8 @@ This uses private Mutter and Shell interfaces, tested with GNOME Shell 49.5 and 
 
 ## Disable or remove
 
-    gnome-extensions disable always-on@local
-    gnome-extensions uninstall always-on@local
+    gnome-extensions disable always-on@cyspiegel.github.io
+    gnome-extensions uninstall always-on@cyspiegel.github.io
 
 ## Rebuild from source
 

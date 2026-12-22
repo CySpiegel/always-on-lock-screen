@@ -1,8 +1,9 @@
 {
-  "uuid": "always-on@local",
+  "uuid": "always-on@cyspiegel.github.io",
   "name": "Always On Lock Screen",
   "description": "Keep the GNOME lock screen visible without changing desktop idle or system suspend settings.",
+  "url": "https://github.com/CySpiegel/always-on-lock-screen",
   "shell-version": ["49"],
   "session-modes": ["user", "unlock-dialog"],
-  "version": 2
+  "version": 3
 }
